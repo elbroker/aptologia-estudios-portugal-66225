@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal (1793 estudios abiertos de Aptología)
+# Estudios de vivienda: Portugal (1794 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-portugal-66225/
 
@@ -51,6 +51,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Albufeira (Portugal) vs Nantes (Francia): Albufeira (Portugal) es 2,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-66225/comparar-venta-albufeira-pt-vs-nantes-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-albufeira-pt-vs-nantes-fr> |
 | [Venta en Albufeira (Portugal) vs Nazaré (Portugal): Albufeira (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-66225/comparar-venta-albufeira-vs-nazare.html) | <https://www.aptologia.com/estudios/comparar-venta-albufeira-vs-nazare> |
 | [Venta en Albufeira (Portugal) vs Novo Hamburgo (Brasil): Albufeira (Portugal) es 6,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-66225/comparar-venta-albufeira-pt-vs-novo-hamburgo-br.html) | <https://www.aptologia.com/estudios/comparar-venta-albufeira-pt-vs-novo-hamburgo-br> |
+| [Venta en Albufeira (Portugal) vs Paraná (Argentina): Albufeira (Portugal) es 8,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-66225/comparar-venta-albufeira-pt-vs-parana-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-albufeira-pt-vs-parana-ar> |
 | [Venta en Albufeira (Portugal) vs Passo Fundo (Brasil): Albufeira (Portugal) es 6,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-66225/comparar-venta-albufeira-pt-vs-passo-fundo-br.html) | <https://www.aptologia.com/estudios/comparar-venta-albufeira-pt-vs-passo-fundo-br> |
 | [Venta en Albufeira (Portugal) vs Pinamar (Argentina): Albufeira (Portugal) es 3,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-66225/comparar-venta-albufeira-pt-vs-pinamar-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-albufeira-pt-vs-pinamar-ar> |
 | [Venta en Albufeira (Portugal) vs Quimper (Francia): Albufeira (Portugal) es 2,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-66225/comparar-venta-albufeira-pt-vs-quimper-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-albufeira-pt-vs-quimper-fr> |
